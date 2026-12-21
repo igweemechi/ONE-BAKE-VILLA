@@ -7,7 +7,7 @@ import { usePageMeta } from '../context/StoreContext';
 export function ContactPage() {
   usePageMeta(
     'Contact OneBakeVilla | Head Office & Customer Care',
-    'Get in touch with OneBakeVilla by phone, WhatsApp, email, or our contact form. Visit our head office at 63A Opebi Road, Ikeja, Lagos.'
+    'Get in touch with OneBakeVilla by phone, WhatsApp, email, or our contact form. Located at Everleigh Estate Greenbank, Australia.'
   );
 
   const [name, setName] = useState('');
@@ -63,10 +63,10 @@ export function ContactPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-5 space-y-6">
           <div className="p-6 rounded-2xl bg-[#F8F4EE] dark:bg-[#1D1310] border border-black/[0.06] dark:border-white/[0.08] space-y-4 text-sm">
-            <h2 className="font-display text-lg font-bold text-[#1A1715] dark:text-[#F5EFEA]">Head Office</h2>
+            <h2 className="font-display text-lg font-bold text-[#1A1715] dark:text-[#F5EFEA]">Our Studio</h2>
             <p className="flex items-start gap-2.5 text-[#6B625B] dark:text-[#BFAEA6]">
               <MapPin className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0 mt-0.5" />
-              <span>63A Opebi Road, Salvation Bus Stop, Ikeja, Lagos 100215</span>
+              <span>Everleigh Estate Greenbank, Australia</span>
             </p>
             <p className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0" />
@@ -93,19 +93,16 @@ export function ContactPage() {
 
           <div className="p-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#1A110E] space-y-3">
             <div className="flex items-center justify-between">
-              <h3 className="font-display text-base font-bold text-[#1A1715] dark:text-[#F5EFEA]">Featured Outlets</h3>
+              <h3 className="font-display text-base font-bold text-[#1A1715] dark:text-[#F5EFEA]">Pickup &amp; Hours</h3>
               <Link to="/pages/find-us" className="text-xs font-semibold text-[#47180e] dark:text-[#E8A889] hover:underline">
-                All 12 outlets →
+                View map →
               </Link>
             </div>
-            <ul className="space-y-2.5 text-xs text-[#6B625B] dark:text-[#BFAEA6]">
-              {STORE_OUTLETS.slice(0, 4).map((o) => (
-                <li key={o.id} className="pb-2 border-b border-black/[0.06] dark:border-white/[0.08] last:border-0 last:pb-0">
-                  <strong className="text-[#1A1715] dark:text-[#F5EFEA] block">{o.name}</strong>
-                  <span>{o.address}</span>
-                </li>
-              ))}
-            </ul>
+            <div className="text-xs text-[#6B625B] dark:text-[#BFAEA6] space-y-1">
+              <strong className="text-[#1A1715] dark:text-[#F5EFEA] block">{STORE_OUTLETS[0].name}</strong>
+              <span className="block">{STORE_OUTLETS[0].address}</span>
+              <span className="block">{STORE_OUTLETS[0].hours}</span>
+            </div>
           </div>
         </div>
 

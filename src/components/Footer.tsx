@@ -42,7 +42,7 @@ export function Footer() {
               <BrandLogo />
             </Link>
             <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed max-w-sm">
-              Celebration cake studio since 2009. Freshly baked every morning and delivered same-day across Lagos Mainland &amp; Island, Magboro, Port Harcourt, and Uyo.
+              Celebration cake studio since 2009. Freshly baked every morning at Everleigh Estate Greenbank, Australia.
             </p>
             <form onSubmit={handleSubscribe} className="pt-2 space-y-2 max-w-sm">
               <label htmlFor="footer-newsletter" className="block text-xs font-semibold text-[#1A1715] dark:text-[#F5EFEA]">
@@ -90,7 +90,7 @@ export function Footer() {
           <div className="lg:col-span-3">
             <h3 className="font-display text-sm font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-3.5">Customer Service</h3>
             <ul className="space-y-2.5 text-sm text-[#6B625B] dark:text-[#BFAEA6]">
-              <li><Link to="/pages/find-us" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Find Our Outlets</Link></li>
+              <li><Link to="/pages/find-us" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Find Us</Link></li>
               <li><Link to="/pages/reviews" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Customer Reviews</Link></li>
               <li><Link to="/pages/faq" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">FAQ</Link></li>
               <li><Link to="/pages/about" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">About OneBakeVilla</Link></li>
@@ -100,10 +100,10 @@ export function Footer() {
           </div>
 
           <div className="lg:col-span-3 space-y-3 text-sm text-[#6B625B] dark:text-[#BFAEA6]">
-            <h3 className="font-display text-sm font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-3.5">Flagship &amp; Contact</h3>
+            <h3 className="font-display text-sm font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-3.5">Location &amp; Contact</h3>
             <p className="flex items-start gap-2">
               <MapPin className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0 mt-0.5" />
-              <span>63A Opebi Road, Salvation Bus Stop, Ikeja, Lagos 100215</span>
+              <span>Everleigh Estate Greenbank, Australia</span>
             </p>
             <p className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0" />

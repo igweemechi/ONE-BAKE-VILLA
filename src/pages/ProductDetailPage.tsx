@@ -269,7 +269,7 @@ export function ProductDetailPage() {
             </p>
             <p className="flex items-center gap-2 text-[#1A1715] dark:text-[#F5EFEA]">
               <Truck className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0" />
-              <span><strong>Delivery:</strong> Chilled vans from $8 (Free pickup at 12+ outlets)</span>
+              <span><strong>Delivery:</strong> Chilled delivery from $8 (Free pickup at Everleigh Estate Greenbank, Australia)</span>
             </p>
             <p className="flex items-center gap-2 text-[#1A1715] dark:text-[#F5EFEA]">
               <ShieldCheck className="w-4 h-4 text-[#47180e] dark:text-[#E8A889] shrink-0" />

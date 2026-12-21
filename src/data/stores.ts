@@ -3,7 +3,7 @@ import { IMAGES, type ProductReview } from './catalog';
 export interface StoreOutlet {
   id: string;
   name: string;
-  region: 'Lagos Mainland' | 'Lagos Island' | 'Ogun State' | 'Port Harcourt' | 'Uyo';
+  region: 'Queensland, Australia';
   address: string;
   phone: string;
   hours: string;
@@ -12,127 +12,19 @@ export interface StoreOutlet {
   coordinates: { lat: number; lng: number };
 }
 
+export const STORE_ADDRESS = 'Everleigh Estate Greenbank, Australia';
+
 export const STORE_OUTLETS: StoreOutlet[] = [
   {
-    id: 'opebi-flagship',
-    name: 'Opebi (Flagship Studio)',
-    region: 'Lagos Mainland',
-    address: '63A Opebi Road, Salvation Bus Stop, Ikeja, Lagos',
+    id: 'everleigh-greenbank',
+    name: 'OneBakeVilla Studio',
+    region: 'Queensland, Australia',
+    address: 'Everleigh Estate Greenbank, Australia',
     phone: '+61-430-401-154',
     hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
     isFlagship: true,
     pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.5964, lng: 3.3563 },
-  },
-  {
-    id: 'gbagada',
-    name: 'Gbagada Outlet',
-    region: 'Lagos Mainland',
-    address: '26 Diya Street, Ifako-Gbagada, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.5553, lng: 3.3869 },
-  },
-  {
-    id: 'surulere',
-    name: 'Surulere Outlet',
-    region: 'Lagos Mainland',
-    address: '6 Akerele Street, by Ogunlana Junction, Surulere, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.4981, lng: 3.3547 },
-  },
-  {
-    id: 'berger',
-    name: 'Berger Outlet',
-    region: 'Lagos Mainland',
-    address: '81 Isheri Road, by Ojodu Bus Stop, Berger, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.6442, lng: 3.3749 },
-  },
-  {
-    id: 'ajao-estate',
-    name: 'Ajao Estate Outlet',
-    region: 'Lagos Mainland',
-    address: '30 Asa Afariogun Street (Opposite Access Bank), Ajao Estate, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.5481, lng: 3.3212 },
-  },
-  {
-    id: 'akowonjo',
-    name: 'Akowonjo / Egbeda Outlet',
-    region: 'Lagos Mainland',
-    address: '130 Akowonjo Road, Kwara Bus Stop, Egbeda, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.6003, lng: 3.3037 },
-  },
-  {
-    id: 'lekki-phase-1',
-    name: 'Lekki Phase 1 Outlet',
-    region: 'Lagos Island',
-    address: '18 Admiralty Way, Lekki Phase 1, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:30 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.4478, lng: 3.4723 },
-  },
-  {
-    id: 'victoria-island',
-    name: 'Victoria Island Outlet',
-    region: 'Lagos Island',
-    address: '42 Adeola Odeku Street, Victoria Island, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:30 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.4281, lng: 3.4219 },
-  },
-  {
-    id: 'ajah',
-    name: 'Ajah / Sangotedo Outlet',
-    region: 'Lagos Island',
-    address: 'KM 22 Lekki–Epe Expressway, by Abraham Adesanya, Ajah, Lagos',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:30 AM – 8:00 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.4698, lng: 3.5852 },
-  },
-  {
-    id: 'magboro',
-    name: 'Magboro Outlet',
-    region: 'Ogun State',
-    address: '2 Lagos–Ibadan Expressway, Magboro Junction, Ogun State',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 7:30 PM',
-    pickupReady: 'Ready in 45 mins',
-    coordinates: { lat: 6.7219, lng: 3.4131 },
-  },
-  {
-    id: 'port-harcourt',
-    name: 'Port Harcourt GRA Outlet',
-    region: 'Port Harcourt',
-    address: '14 Tombia Extension, New GRA, Port Harcourt, Rivers State',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:30 AM – 8:00 PM',
-    pickupReady: 'Ready in 60 mins',
-    coordinates: { lat: 4.8242, lng: 7.0012 },
-  },
-  {
-    id: 'uyo',
-    name: 'Uyo Ewet Housing Outlet',
-    region: 'Uyo',
-    address: 'Plot 8B Ewet Housing Estate, Off Oron Road, Uyo, Akwa Ibom',
-    phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:30 AM – 7:30 PM',
-    pickupReady: 'Ready in 60 mins',
-    coordinates: { lat: 5.0214, lng: 7.9347 },
+    coordinates: { lat: -27.7388, lng: 152.9888 },
   },
 ];
 
@@ -140,7 +32,7 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-1',
     author: 'Alimat Olanrewaju',
-    location: 'Berger, Lagos',
+    location: 'Greenbank, QLD',
     rating: 5,
     date: 'December 2026',
     comment: 'Good and tasty — OneBakeVilla team are doing well. The marble cake stayed moist two days after the party.',
@@ -149,7 +41,7 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-2',
     author: 'Miracle Adedoyin',
-    location: 'Surulere, Lagos',
+    location: 'Everleigh Estate, Greenbank',
     rating: 5,
     date: 'December 2026',
     comment: 'It has been an amazing experience. I love the fast WhatsApp response, neat inscription, and attention to details.',
@@ -158,7 +50,7 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-3',
     author: 'Oredipe Damilare',
-    location: 'Ikeja, Lagos',
+    location: 'Springfield Lakes, QLD',
     rating: 5,
     date: 'November 2026',
     comment: 'Great delivery every single time! They always come through within the promised slot—already booked next month too.',
@@ -167,7 +59,7 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-4',
     author: 'Timothy Aderogba',
-    location: 'Lekki Phase 1, Lagos',
+    location: 'Park Ridge, QLD',
     rating: 5,
     date: 'November 2026',
     comment: 'Their cakes are the best available in the area. Delivered chilled and intact right before our anniversary dinner.',
@@ -176,7 +68,7 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-5',
     author: 'Timmy Balogun',
-    location: 'Gbagada, Lagos',
+    location: 'Logan Reserve, QLD',
     rating: 5,
     date: 'October 2026',
     comment: 'Ordered Chocolate Magic at noon and had it on our table by 3 PM. The ganache was rich without being overly sweet.',
@@ -185,10 +77,10 @@ export const INITIAL_REVIEWS: ProductReview[] = [
   {
     id: 'rev-6',
     author: 'Chidinma Okafor',
-    location: 'Port Harcourt, Rivers',
+    location: 'Brisbane South, QLD',
     rating: 4,
     date: 'October 2026',
-    comment: 'Picked up two boxes of Signature Cupcakes and Banana Loaves from New GRA. Fresh out of the oven and well packaged.',
+    comment: 'Picked up two boxes of Signature Cupcakes and Banana Loaves from Everleigh Estate. Fresh out of the oven and well packaged.',
     productHandle: 'banana-loaves',
   },
 ];
@@ -242,21 +134,21 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'Delivery',
     question: 'How does same-day delivery work?',
     answer:
-      'Orders placed before 3:00 PM (2:00 PM for Ajah & Magboro) for ready-today cakes qualify for same-day delivery in chilled bakery vans within 2–5 hours, depending on your zone.',
+      'Orders placed before 3:00 PM for ready-today cakes qualify for same-day delivery in chilled vehicles from our Everleigh Estate Greenbank, Australia studio within 2–5 hours, depending on your zone.',
   },
   {
     id: 'faq-6',
     category: 'Delivery',
-    question: 'What areas do you deliver to outside Lagos?',
+    question: 'What areas do you deliver to around Greenbank?',
     answer:
-      'Alongside Lagos Mainland and Island, we operate dedicated hubs in Magboro (Ogun State), Port Harcourt (New GRA), and Uyo (Ewet Housing Estate) for local dispatch and pickup.',
+      'We bake and dispatch directly from Everleigh Estate Greenbank, Australia, serving Greenbank, Springfield Lakes, Park Ridge, Logan, and greater Brisbane suburbs.',
   },
   {
     id: 'faq-7',
     category: 'Pickup',
     question: 'Is store pickup free and how quickly is my cake ready?',
     answer:
-      'Store pickup is always $0 across all outlets. Ready-today catalog cakes are packed and ready for collection within 45–60 minutes of order confirmation.',
+      'Studio pickup at Everleigh Estate Greenbank, Australia is always $0. Ready-today catalog cakes are packed and ready for collection within 45–60 minutes of order confirmation.',
   },
   {
     id: 'faq-8',
@@ -277,7 +169,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'Advance Bookings',
     question: 'Can I book a birthday or wedding cake weeks in advance?',
     answer:
-      'Yes—choose any future delivery or pickup date when booking your order via WhatsApp. Wedding cakes over $350 can also be scheduled with our Opebi flagship team weeks ahead.',
+      'Yes—choose any future delivery or pickup date when booking your order via WhatsApp. Wedding cakes over $350 can also be scheduled with our Greenbank studio team weeks ahead.',
   },
   {
     id: 'faq-11',
@@ -314,7 +206,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     image: IMAGES.anniversaryDouble,
     featured: true,
     body: [
-      'One of the first questions customers ask our Opebi and Lekki teams is simple: how many people will a Single 10-inch or Double 12-inch cake actually serve? Because celebrations often bring unexpected extra guests, choosing the right pan diameter and tier height makes all the difference.',
+      'One of the first questions customers ask our Greenbank studio team is simple: how many people will a Single 10-inch or Double 12-inch cake actually serve? Because celebrations often bring unexpected extra guests, choosing the right pan diameter and tier height makes all the difference.',
       'For intimate family dinners of 6 to 10 guests, a Single 8-inch buttercream cake gives generous celebration slices with little waste. Stepping up to a Single 10-inch serves 12 to 18 guests comfortably—our most popular birthday choice.',
       'Once your guest list crosses 30 people, height becomes your best friend. A Double 10-inch cake delivers two full stacked sponges (40–45 party portions) while maintaining dramatic visual presence on the table without taking up excessive width.',
       'For weddings, milestone 50th birthdays, and corporate launches above 80 guests, we recommend pairing a 2-tier or 3-tier display cake with pre-cut kitchen trays of Double Delight or Red Velvet so service stays fast and elegant.',

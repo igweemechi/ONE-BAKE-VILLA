@@ -47,7 +47,7 @@ export function Header() {
       {announcementVisible && (
         <div className="bg-[#F6CE3B] dark:bg-[#E0B528] text-[#1A1715] px-4 h-9 flex items-center justify-center relative text-xs font-medium tracking-wide">
           <p className="truncate pr-8">
-            Baked With Care For You. Made for every celebration.
+            Sweetest memories start here. Made for every celebration
           </p>
           <button
             type="button"
@@ -237,7 +237,7 @@ export function Header() {
                     <div className="col-span-4 bg-[#F8F4EE] dark:bg-[#271A16] rounded-xl p-5 flex flex-col justify-between">
                       <div>
                         <p className="text-xs font-semibold text-[#47180e] dark:text-[#E8A889] mb-1">
-                          Same-day Lagos Delivery
+                          Same-day Local Delivery
                         </p>
                         <h3 className="font-display text-lg font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-2">
                           Browse All Celebration Cakes
@@ -284,7 +284,7 @@ export function Header() {
                       <ul className="space-y-2 text-sm text-[#1A1715] dark:text-[#F5EFEA]">
                         <li>
                           <Link to="/pages/find-us" onClick={closeAll} className="hover:text-[#47180e] dark:hover:text-[#E8A889]">
-                            Find Our Outlets
+                            Find Us
                           </Link>
                         </li>
                         <li>
@@ -461,7 +461,7 @@ export function Header() {
 
                   <div className="pt-2 border-t border-black/10 dark:border-white/10 space-y-1">
                     {[
-                      { label: 'Find Our Outlets', to: '/pages/find-us' },
+                      { label: 'Find Us', to: '/pages/find-us' },
                       { label: 'Customer Reviews', to: '/pages/reviews' },
                       { label: 'Journal', to: '/blogs/news' },
                       { label: 'FAQ', to: '/pages/faq' },

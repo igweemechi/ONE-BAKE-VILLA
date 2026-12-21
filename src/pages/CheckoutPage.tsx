@@ -447,7 +447,7 @@ export function CheckoutPage() {
                           setDeliveryAddress(e.target.value);
                           setErrors((prev) => ({ ...prev, deliveryAddress: '' }));
                         }}
-                        placeholder="14 Admiralty Way, Lekki Phase 1"
+                        placeholder="12 Guroman Drive, Everleigh Estate, Greenbank QLD 4124"
                         className="w-full px-3.5 py-2.5 rounded-xl border border-black/15 dark:border-white/15 bg-white dark:bg-[#120B09] text-[#1A1715] dark:text-[#F5EFEA] text-sm"
                       />
                       {errors.deliveryAddress && (

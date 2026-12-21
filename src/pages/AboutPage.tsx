@@ -9,8 +9,8 @@ const VALUES = [
     desc: 'We never freeze finished celebration cakes. Every sponge, buttercream batch, and ganache glaze is prepared fresh each day across our kitchens.',
   },
   {
-    title: 'Honest Neighbourhood Access',
-    desc: 'From Ikeja and Surulere to Lekki, Magboro, Port Harcourt, and Uyo, our outlets bring studio-grade celebration cakes close to home.',
+    title: 'Honest Local Access',
+    desc: 'Baked daily at Everleigh Estate Greenbank, Australia, bringing studio-grade celebration cakes straight to your table.',
   },
   {
     title: 'Care in Every Detail',
@@ -21,7 +21,7 @@ const VALUES = [
 export function AboutPage() {
   usePageMeta(
     'About OneBakeVilla | Celebration Cake Studio Since 2009',
-    'Discover the story, mission, vision, and bakery craftsmanship behind OneBakeVilla across Lagos, Ogun, Port Harcourt, and Uyo.'
+    'Discover the story, mission, vision, and bakery craftsmanship behind OneBakeVilla at Everleigh Estate Greenbank, Australia.'
   );
 
   return (
@@ -35,10 +35,10 @@ export function AboutPage() {
             Baked With Care For Every Celebration
           </h1>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            Founded in 2009, OneBakeVilla &amp; Confections grew from a neighbourhood passion for moist, reliable celebration sponges into a beloved cake studio—spanning outlets across Lagos Mainland and Island, Magboro, Port Harcourt, and Uyo.
+            Founded in 2009, OneBakeVilla &amp; Confections grew from a passion for moist, reliable celebration sponges into a beloved cake studio at Everleigh Estate Greenbank, Australia.
           </p>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            Whether you walk into our Opebi flagship for a spontaneous birthday Marble Cake or design a three-tier wedding centrepiece online, our promise stays unchanged: honest ingredients, crisp craftsmanship, and on-time delivery.
+            Whether you pick up a spontaneous birthday Marble Cake from our Greenbank studio or book a multi-tier wedding centrepiece online, our promise stays unchanged: honest ingredients, crisp craftsmanship, and on-time delivery.
           </p>
           <div className="pt-2 flex flex-wrap gap-3">
             <Link
@@ -51,7 +51,7 @@ export function AboutPage() {
               to="/pages/find-us"
               className="px-6 py-3 rounded-xl border border-black/15 dark:border-white/15 text-sm font-semibold text-[#1A1715] dark:text-[#F5EFEA]"
             >
-              Visit Our Outlets
+              Visit Our Studio
             </Link>
           </div>
         </div>

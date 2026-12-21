@@ -564,7 +564,7 @@ export function CustomBuilderPage() {
                     Step 7: Select Delivery or Store Pickup
                   </h2>
                   <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6]">
-                    Chilled delivery across Lagos, Ogun, Port Harcourt &amp; Uyo, or free outlet pickup.
+                    Chilled delivery around Greenbank &amp; Brisbane South, or free pickup at Everleigh Estate Greenbank, Australia.
                   </p>
                 </div>
 

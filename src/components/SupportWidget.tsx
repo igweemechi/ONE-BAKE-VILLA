@@ -27,7 +27,7 @@ export function SupportWidget() {
             <div className="bg-[#47180e] text-white px-4 py-3.5 flex items-center justify-between">
               <div>
                 <p className="font-display text-sm font-bold">Need help with an order?</p>
-                <p className="text-[11px] text-white/80">Opebi Studio · Open Daily 8am–8pm</p>
+                <p className="text-[11px] text-white/80">Everleigh Estate, Greenbank · Open Daily 8am–8pm</p>
               </div>
               <button
                 type="button"

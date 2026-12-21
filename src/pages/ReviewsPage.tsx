@@ -3,11 +3,11 @@ import { Star } from 'lucide-react';
 import { usePageMeta, useStore } from '../context/StoreContext';
 
 export function ReviewsPage() {
-  usePageMeta('Customer Reviews (4.8 ★) | OneBakeVilla', 'Read 491+ verified customer reviews for OneBakeVilla across Lagos, Ogun, Port Harcourt, and Uyo, or share your own experience.');
+  usePageMeta('Customer Reviews (4.8 ★) | OneBakeVilla', 'Read 491+ verified customer reviews for OneBakeVilla at Everleigh Estate Greenbank, Australia, or share your own experience.');
 
   const { reviews, addReview } = useStore();
   const [author, setAuthor] = useState('');
-  const [location, setLocation] = useState('Ikeja, Lagos');
+  const [location, setLocation] = useState('Greenbank, QLD');
   const [rating, setRating] = useState(5);
   const [comment, setComment] = useState('');
   const [submitting, setSubmitting] = useState(false);
@@ -50,7 +50,7 @@ export function ReviewsPage() {
             Customer Reviews
           </h1>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] mt-2">
-            Real feedback from birthday, wedding, and celebration tables across every outlet.
+            Real feedback from birthday, wedding, and celebration tables around Everleigh Estate Greenbank, Australia.
           </p>
         </div>
 
@@ -123,7 +123,7 @@ export function ReviewsPage() {
                 type="text"
                 value={location}
                 onChange={(e) => setLocation(e.target.value)}
-                placeholder="Lekki Phase 1, Lagos"
+                placeholder="Greenbank, QLD"
                 className="w-full px-3.5 py-2.5 rounded-xl border border-black/15 dark:border-white/15 bg-white dark:bg-[#120B09] text-[#1A1715] dark:text-[#F5EFEA] text-sm"
               />
             </div>

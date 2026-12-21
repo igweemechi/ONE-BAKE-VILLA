@@ -249,7 +249,6 @@ export function CatalogPage({ mode }: { mode?: 'occasions-hub' }) {
             <option value="featured">Featured</option>
             <option value="price-asc">Price: Low to High</option>
             <option value="price-desc">Price: High to Low</option>
-            <option value="title-asc">Alphabetical (A–Z)</option>
           </select>
         </div>
       </div>
