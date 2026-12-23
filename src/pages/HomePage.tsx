@@ -34,11 +34,11 @@ const HERO_SLIDES = [
   },
   {
     eyebrow: 'Rich Dessert Indulgence',
-    headline: 'Red velvet & dark Belgian chocolate magic.',
-    subcopy: 'Double-layered dessert sponges finished in whipped ganache and cream cheese.',
+    headline: 'Signature Creamy Red velvet magic in cake - pans',
+    subcopy: 'Cake pans desserts available in 10 cake flavours for only $8.',
     image: IMAGES.dessertChocolateVelvet,
     alt: 'OneBakeVilla Mix red velvet and dark chocolate ganache cake on travertine stand',
-    primaryLabel: 'Shop Dessert Cakes',
+    primaryLabel: 'Shop Milestone Cakes',
     primaryTo: '/collections/dessert-cakes',
     secondaryLabel: 'Explore Cakes',
     secondaryTo: '/collections/all',
@@ -87,13 +87,13 @@ const PROMO_BANNERS = [
     to: '/collections/anniversary',
   },
   {
-    title: 'Fresh loaf cakes',
-    caption: 'Warm spiced banana loaves & everyday bakery bakes',
+    title: 'Artisan cupcakes',
+    caption: 'Swirl-frosted vanilla, red velvet & chocolate boxes',
     image: IMAGES.treatsLoafCupcakes,
-    to: '/collections/loaf-cakes',
+    to: '/collections/cupcakes',
   },
   {
-    title: 'Dessert favourites',
+    title: 'Milestone favourites',
     caption: 'Chocolate Magic, OneBakeVilla Mix, and Cake in a Can',
     image: IMAGES.dessertChocolateVelvet,
     to: '/collections/dessert-cakes',
@@ -130,7 +130,7 @@ const HOW_IT_WORKS = [
 export function HomePage() {
   usePageMeta(
     'OneBakeVilla – Celebration Cakes & Same-Day Delivery',
-    'Fresh celebration cakes, buttercream and dessert cakes, cake in a can, and custom cake designs baked daily with same-day chilled delivery.'
+    'Fresh celebration cakes, birthday and milestone cakes, cake in a can, and custom cake designs baked daily with same-day chilled delivery.'
   );
 
   const { reviews } = useStore();
@@ -253,8 +253,8 @@ export function HomePage() {
               className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#F8F4EE] dark:bg-[#1D1310] rounded-xl"
             >
               {[
-                { id: 'buttercream', label: 'Buttercream Cakes' },
-                { id: 'dessert', label: 'Dessert Cakes' },
+                { id: 'buttercream', label: 'Birthday Cakes' },
+                { id: 'dessert', label: 'Milestone Cakes' },
                 { id: 'treats', label: 'OneBakeVilla Treats' },
               ].map((tab) => (
                 <button

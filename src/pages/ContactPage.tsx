@@ -56,7 +56,7 @@ export function ContactPage() {
           Contact OneBakeVilla
         </h1>
         <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] mt-2">
-          Speak with our celebration desk for corporate orders, wedding consultations, or delivery assistance—open 7 days a week from 8:00 AM to 8:00 PM.
+          Speak with our celebration desk for event orders, wedding consultations, or delivery assistance—open 7 days a week from 8:00 AM to 8:00 PM.
         </p>
       </div>
 

@@ -20,7 +20,7 @@ export function JournalPage() {
   const selectedArticle = slug ? JOURNAL_ARTICLES.find((a) => a.slug === slug) : undefined;
 
   usePageMeta(
-    selectedArticle ? `${selectedArticle.title} | OneBakeVilla Journal` : 'The Bakery Journal | OneBakeVilla',
+    selectedArticle ? `${selectedArticle.title} | The Sweet Note` : 'The Sweet Note | OneBakeVilla',
     selectedArticle?.excerpt ?? 'Celebration planning tips, cake size guides, and stories from the OneBakeVilla kitchen.'
   );
 
@@ -43,7 +43,7 @@ export function JournalPage() {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#47180e] dark:text-[#E8A889] hover:underline"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>Back to Journal</span>
+          <span>Back to The Sweet Note</span>
         </Link>
 
         <header className="space-y-4">
@@ -86,7 +86,7 @@ export function JournalPage() {
         </div>
 
         <section className="pt-10 border-t border-black/10 dark:border-white/10 space-y-5">
-          <h2 className="font-display text-2xl font-bold text-[#1A1715] dark:text-[#F5EFEA]">More from the Journal</h2>
+          <h2 className="font-display text-2xl font-bold text-[#1A1715] dark:text-[#F5EFEA]">More from The Sweet Note</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {related.map((post) => (
               <Link
@@ -128,7 +128,7 @@ export function JournalPage() {
           Stories &amp; Guides
         </p>
         <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#1A1715] dark:text-[#F5EFEA]">
-          The OneBakeVilla Journal
+          The Sweet Note
         </h1>
         <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] mt-2">
           Portion guides, pastry craft notes, and celebration inspiration from our bakery studio.

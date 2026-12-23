@@ -29,17 +29,21 @@ export function AboutPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         <div className="lg:col-span-6 space-y-5">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#47180e] dark:text-[#E8A889]">
-            Our Story · Since 2009
+            Our Story · Since 2022
           </p>
           <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#1A1715] dark:text-[#F5EFEA] leading-tight">
             Baked With Care For Every Celebration
           </h1>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            Founded in 2009, OneBakeVilla &amp; Confections grew from a passion for moist, reliable celebration sponges into a beloved cake studio at Everleigh Estate Greenbank, Australia.
+            ONE BAKE VILLA began in May 2022, born out of a shared passion for baking and a love for creating something special. What started as a passion has grown into a commitment to creativity, intentionality and making every cake an experience worth remembering.
           </p>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            Whether you pick up a spontaneous birthday Marble Cake from our Greenbank studio or book a multi-tier wedding centrepiece online, our promise stays unchanged: honest ingredients, crisp craftsmanship, and on-time delivery.
+            We believe a cake is more than just a dessert. It is often the centrepiece of a celebration, a conversation starter and a beautiful part of memories that last long after the occasion has passed. That is why we are intentional about every flavour, detail and design, creating cakes our customers are excited to unveil, proud to present, happy to share and delighted to remember.
           </p>
+        <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
+            At ONE BAKE VILLA, we bring together passion, creativity, love and intention to create cakes that feel special, look unforgettable and make every celebration even more meaningful. Because when you choose a cake from us, we want you to Be Proud of It.
+          </p>
+
           <div className="pt-2 flex flex-wrap gap-3">
             <Link
               to="/collections/all"
@@ -70,19 +74,19 @@ export function AboutPage() {
         <div className="p-8 rounded-3xl bg-[#F8F4EE] dark:bg-[#1D1310] border border-black/[0.06] dark:border-white/[0.08] space-y-3">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#47180e] dark:text-[#E8A889]">Our Mission</p>
           <h2 className="font-display text-2xl font-bold text-[#1A1715] dark:text-[#F5EFEA]">
-            Make effortless, fresh celebration cakes accessible on the same day.
+            To make our delightful cake flavours and thoughtfully crafted designs easily accessible to customers for their celebrations and milestones.
           </h2>
           <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            To combine warm hospitality with disciplined patisserie standards so families and teams can celebrate without compromise—even at short notice.
+             Through continuous innovation, creativity and a commitment to exceeding expectations, we strive to deliver exceptional cakes and memorable experiences that earn our customers’ trust and inspire lasting relationships with our brand.
           </p>
         </div>
         <div className="p-8 rounded-3xl bg-[#F8F4EE] dark:bg-[#1D1310] border border-black/[0.06] dark:border-white/[0.08] space-y-3">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#47180e] dark:text-[#E8A889]">Our Vision</p>
           <h2 className="font-display text-2xl font-bold text-[#1A1715] dark:text-[#F5EFEA]">
-            The benchmark for celebration baking and joyful gifting.
+            To become one of Australia’s most sought-after cake brands,
           </h2>
           <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-            To be the first bakery families think of for birthdays, weddings, anniversaries, and everyday moments of sweetness.
+            recognised for our exceptional variety of delicious cake flavours and intentionally creative designs. We aspire to build a community of loyal customers who trust and proudly associate with our brand because of the quality, creativity and memorable experiences we consistently deliver.
           </p>
         </div>
       </section>

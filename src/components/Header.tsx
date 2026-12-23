@@ -118,7 +118,7 @@ export function Header() {
               onClick={closeAll}
               className="py-2 whitespace-nowrap shrink-0 hover:text-[#47180e] dark:hover:text-[#E8A889] transition-colors"
             >
-              Dessert Cakes
+              Milestone Cakes
             </Link>
 
             <div
@@ -221,7 +221,7 @@ export function Header() {
                       <p className="text-xs font-semibold uppercase tracking-wider text-[#6B625B] dark:text-[#BFAEA6] mb-4">
                         All Bakery Categories
                       </p>
-                      <div className="grid grid-cols-3 gap-x-6 gap-y-2.5">
+                      <div className="grid grid-cols-2 gap-x-6 gap-y-2.5">
                         {PRODUCT_CATEGORIES.map((cat) => (
                           <Link
                             key={cat.slug}
@@ -243,7 +243,7 @@ export function Header() {
                           Browse All Celebration Cakes
                         </h3>
                         <p className="text-xs text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-                          Order ready-today buttercream, dessert cakes, and loaf cakes before 3:00 PM for chilled delivery.
+                          Order ready-today birthday cakes, milestone cakes, and cupcakes before 3:00 PM for chilled delivery.
                         </p>
                       </div>
                       <Link
@@ -258,7 +258,7 @@ export function Header() {
                 )}
 
                 {openMenu === 'occasions' && (
-                  <div className="grid grid-cols-4 gap-5">
+                  <div className="grid grid-cols-5 gap-5">
                     {OCCASION_COLLECTIONS.map((occ) => (
                       <Link
                         key={occ.slug}
@@ -316,7 +316,7 @@ export function Header() {
                         </li>
                         <li>
                           <Link to="/blogs/news" onClick={closeAll} className="hover:text-[#47180e] dark:hover:text-[#E8A889]">
-                            Bakery Journal
+                            The Sweet Note
                           </Link>
                         </li>
                       </ul>
@@ -343,7 +343,7 @@ export function Header() {
                         Explore by Occasion
                       </p>
                       <p className="text-xs text-[#6B625B] dark:text-[#BFAEA6] mt-1 mb-3">
-                        Browse curated cakes for birthdays, weddings, anniversaries, and corporate milestones.
+                        Browse curated cakes for birthdays, weddings, anniversaries, and graduations.
                       </p>
                       <Link
                         to="/collections/occasions"
@@ -463,7 +463,7 @@ export function Header() {
                     {[
                       { label: 'Find Us', to: '/pages/find-us' },
                       { label: 'Customer Reviews', to: '/pages/reviews' },
-                      { label: 'Journal', to: '/blogs/news' },
+                      { label: 'The Sweet Note', to: '/blogs/news' },
                       { label: 'FAQ', to: '/pages/faq' },
                       { label: 'About OneBakeVilla', to: '/pages/about' },
                       { label: 'Contact Us', to: '/pages/contact' },

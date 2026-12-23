@@ -80,7 +80,7 @@ export function CartDrawer() {
                   <div>
                     <p className="font-display text-lg font-bold">Your bag is empty</p>
                     <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6] mt-1">
-                      Explore freshly baked buttercream cakes, dessert cakes, and treats ready for same-day delivery.
+                      Explore freshly baked birthday cakes, milestone cakes, and treats ready for same-day delivery.
                     </p>
                   </div>
                   <Link

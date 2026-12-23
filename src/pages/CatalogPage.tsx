@@ -38,9 +38,9 @@ export function CatalogPage({ mode }: { mode?: 'occasions-hub' }) {
     ? 'Cakes by Occasion'
     : meta?.title ?? 'All Celebration Cakes';
   const pageDesc = isOccasionsHub
-    ? 'Curated celebration cakes for birthdays, weddings, anniversaries, corporate events, graduations, and baby showers.'
+    ? 'Curated celebration cakes for birthdays, weddings, anniversaries, graduations, and special occasions.'
     : meta?.description ??
-      'Browse freshly baked buttercream cakes, dessert cakes, cake in a can, loaf cakes, and celebration treats ready for same-day delivery.';
+      'Browse freshly baked birthday cakes, milestone cakes, cake in a can, cupcakes, and celebration treats ready for same-day delivery.';
 
   usePageMeta(`${pageTitle} | OneBakeVilla`, pageDesc);
 
@@ -71,7 +71,7 @@ export function CatalogPage({ mode }: { mode?: 'occasions-hub' }) {
             Cakes for Every Occasion
           </h1>
           <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] mt-3 leading-relaxed">
-            Whether you are hosting an intimate birthday dinner, a 200-guest wedding reception, or a corporate milestone, choose an occasion below.
+            Whether you are hosting an intimate birthday dinner, a 200-guest wedding reception, or a graduation celebration, choose an occasion below.
           </p>
         </div>
 
@@ -109,7 +109,7 @@ export function CatalogPage({ mode }: { mode?: 'occasions-hub' }) {
           <h2 className="font-display text-2xl font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-6">
             Shop by Cake Style &amp; Treats
           </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-3">
             {PRODUCT_CATEGORIES.map((cat) => (
               <Link
                 key={cat.slug}

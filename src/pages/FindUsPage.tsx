@@ -24,7 +24,7 @@ export function FindUsPage() {
           Find OneBakeVilla
         </h1>
         <p className="text-sm sm:text-base text-[#6B625B] dark:text-[#BFAEA6] mt-2">
-          Visit our bakery studio for freshly baked celebration cakes, cupcakes, and banana loaves, or book ahead on WhatsApp for free 45-minute pickup.
+          Order online for our freshly baked celebration cakes, Milestone cakes and cupcakes for Same-day and Next-day cakes.
         </p>
       </div>
 

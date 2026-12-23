@@ -78,10 +78,9 @@ export function Footer() {
             <h3 className="font-display text-sm font-bold text-[#1A1715] dark:text-[#F5EFEA] mb-3.5">Shop Cakes</h3>
             <ul className="space-y-2.5 text-sm text-[#6B625B] dark:text-[#BFAEA6]">
               <li><Link to="/collections/all" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">All Cakes</Link></li>
-              <li><Link to="/collections/buttercream-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Buttercream Cakes</Link></li>
-              <li><Link to="/collections/dessert-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Dessert Cakes</Link></li>
+              <li><Link to="/collections/buttercream-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Birthday Cakes</Link></li>
+              <li><Link to="/collections/dessert-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Milestone Cakes</Link></li>
               <li><Link to="/collections/cake-in-a-can" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Cake in a Can</Link></li>
-              <li><Link to="/collections/loaf-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Loaf Cakes</Link></li>
               <li><Link to="/collections/cupcakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Cupcakes</Link></li>
               <li><Link to="/collections/occasions" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Occasion Cakes</Link></li>
             </ul>
@@ -94,7 +93,7 @@ export function Footer() {
               <li><Link to="/pages/reviews" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Customer Reviews</Link></li>
               <li><Link to="/pages/faq" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">FAQ</Link></li>
               <li><Link to="/pages/about" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">About OneBakeVilla</Link></li>
-              <li><Link to="/blogs/news" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Bakery Journal</Link></li>
+              <li><Link to="/blogs/news" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">The Sweet Note</Link></li>
               <li><Link to="/pages/contact" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Contact Us</Link></li>
             </ul>
           </div>

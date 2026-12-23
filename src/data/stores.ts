@@ -21,9 +21,9 @@ export const STORE_OUTLETS: StoreOutlet[] = [
     region: 'Queensland, Australia',
     address: 'Everleigh Estate Greenbank, Australia',
     phone: '+61-430-401-154',
-    hours: 'Mon–Sun: 8:00 AM – 8:00 PM',
+    hours: 'Mon–Sat: 9:30 AM – 3:00 PM',
     isFlagship: true,
-    pickupReady: 'Ready in 45 mins',
+    pickupReady: 'Same-day cake',
     coordinates: { lat: -27.7388, lng: 152.9888 },
   },
 ];
@@ -103,81 +103,89 @@ export interface FaqItem {
 export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-1',
-    category: 'Cake Flavours',
-    question: 'What sponge flavours are baked daily for ready-to-order cakes?',
+    category: 'Custom Orders',
+    question: 'Do you offer same-day cake orders?',
     answer:
-      'Every OneBakeVilla outlet bakes Vanilla, Classic Marble, Double Delight (Vanilla & Chocolate), Red Velvet & Chocolate, Chocolate Magic, and Spiced Fruit Cake fresh daily.',
+      'Yes! We offer same-day cake orders for customers who need a cake at short notice. Simply browse our available same-day cakes on the website, select your preferred cake and place your order before 12 noon. Your cake will be prepared and ready for collection within approximately 3–4 hours.',
   },
   {
     id: 'faq-2',
-    category: 'Cake Flavours',
-    question: 'Do you offer non-alcoholic fruit cakes or nut-free options?',
+    category: 'Custom Orders',
+    question: 'What is the cut-off time for same-day cake orders?',
     answer:
-      'Yes. Our fruit cakes can be prepared completely alcohol-free using natural citrus juice maceration. Let us know in the order note at checkout if you require a nut-free sponge.',
+      'All same-day orders must be placed before 12 noon. Orders placed after 12 noon will automatically be scheduled for the following day.',
   },
   {
     id: 'faq-3',
     category: 'Custom Orders',
-    question: 'How far in advance should I book a custom or fondant cake?',
+    question: 'How long does it take to prepare a same-day cake?',
     answer:
-      'Buttercream customisations usually need 24 hours notice, while sculpted fondant cakes and tiered wedding cakes require 48 to 72 hours so our decorators can craft sugar flowers and toppers properly.',
+      'Please allow approximately 3–4 hours from the time your order is placed for preparation. All same-day orders must be ready within our operating hours of 9:30 am to 3:00 pm.',
   },
   {
     id: 'faq-4',
     category: 'Custom Orders',
-    question: 'Can I match my cake colours to an event theme or brand palette?',
+    question: 'Can I order a cake today for collection tomorrow',
     answer:
-      'Yes. On any cake product page you can select your preferred decoration style or include colour and inscription notes for our cake studio team at checkout.',
+      'Absolutely! You can place an order for next-day collection at any time, subject to availability. Your cake will be prepared and ready for collection the following day between 9:30 am and 3:00 pm.',
   },
   {
     id: 'faq-5',
-    category: 'Delivery',
-    question: 'How does same-day delivery work?',
+    category: 'Cake Flavours',
+    question: 'What cake flavours are available for same-day orders',
     answer:
-      'Orders placed before 3:00 PM for ready-today cakes qualify for same-day delivery in chilled vehicles from our Everleigh Estate Greenbank, Australia studio within 2–5 hours, depending on your zone.',
+      'We currently offer four selected cake flavours for same-day orders. You can browse the available flavours, cake designs and sizes directly on our website.',
   },
   {
     id: 'faq-6',
-    category: 'Delivery',
-    question: 'What areas do you deliver to around Greenbank?',
+    category: 'Cake Flavours',
+    question: 'What cake flavours are available for next-day orders?',
     answer:
-      'We bake and dispatch directly from Everleigh Estate Greenbank, Australia, serving Greenbank, Springfield Lakes, Park Ridge, Logan, and greater Brisbane suburbs.',
+      'Our next-day cake collection offers up to 10 cake flavours, giving you more variety to choose from. All available flavours and cake options are displayed on our website.',
   },
   {
     id: 'faq-7',
-    category: 'Pickup',
-    question: 'Is store pickup free and how quickly is my cake ready?',
+    category: 'Advance Bookings',
+    question: 'Do you accept custom cake orders?',
     answer:
-      'Studio pickup at Everleigh Estate Greenbank, Australia is always $0. Ready-today catalog cakes are packed and ready for collection within 45–60 minutes of order confirmation.',
+      'Yes! We still welcome custom cake orders for birthdays, celebrations and other special occasions. However, all custom-designed cakes require a minimum of 7 days’ notice to allow sufficient time for planning and preparation. For ready-to-order cakes, please browse our same-day and next-day collections on the website.',
   },
   {
     id: 'faq-8',
-    category: 'Payments',
-    question: 'How do payments work after I book my order?',
+    category: 'Advance Bookings',
+    question: 'Can I request a cake design or flavour that is not listed on your website?',
     answer:
-      'Once you send your booking on WhatsApp, our bakery team confirms availability for your date and time and shares direct payment instructions inside WhatsApp—no online card details are collected on the site.',
+      'Our ready-to-order cakes are limited to the flavours, designs and options displayed on our website. If you have a specific design in mind that is not listed, you may enquire about a custom cake. Please note that custom cake orders require a minimum of 7 days’ notice.',
   },
   {
     id: 'faq-9',
-    category: 'Cancellations',
-    question: 'Can I reschedule or cancel an order?',
+    category: 'Delivery',
+    question: 'Do you offer cake delivery?',
     answer:
-      'Date or delivery-slot changes are free up to 24 hours before dispatch. Custom orders already in decoration cannot be cancelled, though we can reschedule delivery within 48 hours.',
+      'Yes! We offer cake delivery at an additional cost. Delivery fees are calculated based on the distance between our studio and your delivery address. We currently deliver within a 65 km radius of our studio at Everleigh Estate, Greenbank, Queensland.',
   },
   {
     id: 'faq-10',
-    category: 'Advance Bookings',
-    question: 'Can I book a birthday or wedding cake weeks in advance?',
+    category: 'Delivery',
+    question: 'How much does cake delivery cost?',
     answer:
-      'Yes—choose any future delivery or pickup date when booking your order via WhatsApp. Wedding cakes over $350 can also be scheduled with our Greenbank studio team weeks ahead.',
+      'Delivery fees vary depending on your location and distance from our studio. Once you provide your delivery address, the applicable delivery fee can be confirmed. Alternatively, you can choose to collect your cake from our studio for $0.',
   },
   {
     id: 'faq-11',
-    category: 'Promotions',
-    question: 'Are there loyalty discounts or promo codes available?',
+    category: 'Pickup',
+    question: 'Where can I collect my cake?',
     answer:
-      'Yes! Returning shoppers earn OneBakeVilla Rewards points automatically, and you can apply active codes such as VILLA10 (10% off) or CELEBRATE5 (5% off) directly in your bag or checkout.',
+      '$0 cake collection is available from our studio at Everleigh Estate, Greenbank, Queensland. Once your cake is ready, you can collect it within our operating hours of 9:30 am to 3:00 pm.',
   },
+  {
+    id: 'faq-12',
+    category: 'Promotions',
+    question: 'What are your operating hours?',
+    answer:
+      'Our operating and collection hours are between 9:30 am and 3:00 pm. Same-day orders must be placed before 12 noon, while orders placed after the cut-off time will be scheduled for the following day. Thank you for choosing ONE BAKE VILLA. We look forward to making your celebrations a little sweeter!',
+  },
+
 ];
 
 export interface JournalArticle {
@@ -256,7 +264,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     image: IMAGES.treatsLoafCupcakes,
     body: [
       'Forgotten anniversaries and surprise office promotions happen to the best of us. Because our bakeries stock freshly baked sponges every morning, same-day delivery never feels rushed.',
-      'Place your order before 3:00 PM for ready-today buttercream, dessert cakes, cupcakes, or banana loaves, include the recipient phone number and custom inscription, and add our acrylic topper kit for instant celebration impact.',
+      'Place your order before 3:00 PM for ready-today birthday cakes, milestone cakes, cupcakes, or banana loaves, include the recipient phone number and custom inscription, and add our acrylic topper kit for instant celebration impact.',
     ],
   },
 ];

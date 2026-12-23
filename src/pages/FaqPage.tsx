@@ -95,7 +95,7 @@ export function FaqPage() {
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.15 }}
-                    className="px-6 pb-5 text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed border-t border-black/[0.06] dark:border-white/[0.08] pt-3"
+                    className="px-6 pb-5 text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed whitespace-pre-line border-t border-black/[0.06] dark:border-white/[0.08] pt-3"
                   >
                     {item.answer}
                   </motion.div>
