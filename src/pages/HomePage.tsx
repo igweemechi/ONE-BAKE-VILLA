@@ -445,7 +445,7 @@ export function HomePage() {
                 Baked With Care For You
               </h2>
               <p className="text-sm sm:text-base text-white/80 mt-1.5">
-                Made for every celebration—since 2009 at OneBakeVilla, Everleigh Estate Greenbank, Australia.
+                Made for every celebration—since 2022 at OneBakeVilla, Everleigh Estate Greenbank, Australia.
               </p>
             </div>
             <Link

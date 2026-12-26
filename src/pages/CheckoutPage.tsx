@@ -354,7 +354,7 @@ export function CheckoutPage() {
                         setWhatsappPhone(e.target.value);
                         setErrors((prev) => ({ ...prev, whatsappPhone: '' }));
                       }}
-                      placeholder="+61-430-401-154"
+                      placeholder="+61 452 596 861"
                       className="w-full px-3.5 py-2.5 rounded-xl border border-black/15 dark:border-white/15 bg-white dark:bg-[#120B09] text-[#1A1715] dark:text-[#F5EFEA] text-sm"
                     />
                     {errors.whatsappPhone && (

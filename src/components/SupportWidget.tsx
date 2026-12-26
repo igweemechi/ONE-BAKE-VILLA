@@ -59,7 +59,7 @@ export function SupportWidget() {
               </Link>
 
               <a
-                href="https://wa.me/61430401154?text=Hello%20OneBakeVilla%2C%20I%20would%20like%20help%20with%20a%20cake%20order."
+                href="https://wa.me/61452596861?text=Hello%20OneBakeVilla%2C%20I%20would%20like%20help%20with%20a%20cake%20order."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-2 flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5B] text-white text-xs font-semibold transition-colors"
@@ -74,7 +74,7 @@ export function SupportWidget() {
 
       <div className="flex items-center gap-2">
         <a
-          href="https://wa.me/61430401154?text=Hello%20OneBakeVilla%2C%20I%27m%20interested%20in%20a%20cake."
+          href="https://wa.me/61452596861?text=Hello%20OneBakeVilla%2C%20I%27m%20interested%20in%20a%20cake."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat with OneBakeVilla on WhatsApp"

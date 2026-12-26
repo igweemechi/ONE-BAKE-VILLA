@@ -74,7 +74,7 @@ export function FindUsPage() {
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <a
-              href="https://wa.me/61430401154"
+              href="https://wa.me/61452596861"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5B] text-white text-xs font-semibold transition-colors"

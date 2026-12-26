@@ -20,7 +20,7 @@ const VALUES = [
 
 export function AboutPage() {
   usePageMeta(
-    'About OneBakeVilla | Celebration Cake Studio Since 2009',
+    'About OneBakeVilla | Celebration Cake Studio Since 2022',
     'Discover the story, mission, vision, and bakery craftsmanship behind OneBakeVilla at Everleigh Estate Greenbank, Australia.'
   );
 

@@ -212,7 +212,8 @@ test('formatWhatsAppBookingMessage and buildWhatsAppBookingUrl build accurate en
   assert.match(msg, /Please confirm the availability and provide the next steps for payment\./);
 
   const url = buildWhatsAppBookingUrl(msg);
-  assert.ok(url.startsWith(`https://wa.me/${BUSINESS_WHATSAPP_NUMBER}?text=`));
+  assert.equal(BUSINESS_WHATSAPP_NUMBER, '61452596861');
+  assert.ok(url.startsWith('https://wa.me/61452596861?text='));
   assert.equal(decodeURIComponent(url.split('?text=')[1]), msg);
 });
 

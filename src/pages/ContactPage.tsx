@@ -81,7 +81,7 @@ export function ContactPage() {
               </a>
             </p>
             <a
-              href="https://wa.me/61430401154"
+              href="https://wa.me/61452596861"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1EBE5B] text-white text-xs font-semibold"
@@ -171,7 +171,7 @@ export function ContactPage() {
                   type="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="+61-430-401-154"
+                  placeholder="+61 452 596 861"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-black/15 dark:border-white/15 bg-white dark:bg-[#120B09] text-[#1A1715] dark:text-[#F5EFEA] text-sm"
                 />
               </div>

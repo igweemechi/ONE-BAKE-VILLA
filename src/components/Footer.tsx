@@ -42,7 +42,7 @@ export function Footer() {
               <BrandLogo />
             </Link>
             <p className="text-sm text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed max-w-sm">
-              Celebration cake studio since 2009. Freshly baked every morning at Everleigh Estate Greenbank, Australia.
+              Celebration cake studio since 2022. Freshly baked every morning at Everleigh Estate Greenbank, Australia.
             </p>
             <form onSubmit={handleSubscribe} className="pt-2 space-y-2 max-w-sm">
               <label htmlFor="footer-newsletter" className="block text-xs font-semibold text-[#1A1715] dark:text-[#F5EFEA]">
@@ -115,7 +115,7 @@ export function Footer() {
             <p className="flex items-center gap-2">
               <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" />
               <a
-                href="https://wa.me/61430401154"
+                href="https://wa.me/61452596861"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#1A1715] dark:hover:text-[#F5EFEA] font-medium"

@@ -273,8 +273,8 @@ export function filterAndSortProducts<T extends FilterableProduct>(
   return sorted;
 }
 
-export const BUSINESS_WHATSAPP_NUMBER = '61430401154';
-export const BUSINESS_WHATSAPP_DISPLAY = '+61-430-401-154';
+export const BUSINESS_WHATSAPP_NUMBER = '61452596861';
+export const BUSINESS_WHATSAPP_DISPLAY = '+61 452 596 861';
 
 export type BookingOrderStatus =
   | 'Booking Initiated'
