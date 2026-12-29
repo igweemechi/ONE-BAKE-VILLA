@@ -130,6 +130,14 @@ test('filterAndSortProducts filters by category, availability, query and sorts b
   const queryMatch = filterAndSortProducts(sample, { query: 'wedding' });
   assert.equal(queryMatch.length, 1);
   assert.equal(queryMatch[0].id, '2');
+
+  const sameDay = filterAndSortProducts(sample, { category: 'same-day-cake' });
+  assert.equal(sameDay.length, 2);
+  assert.ok(sameDay.every((p) => p.availableToday));
+
+  const nextDay = filterAndSortProducts(sample, { category: 'next-day-cake' });
+  assert.equal(nextDay.length, 1);
+  assert.equal(nextDay[0].id, '2');
 });
 
 test('validateWhatsAppBooking validates required fields, optional email, and cart count', () => {

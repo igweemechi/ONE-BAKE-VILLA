@@ -236,7 +236,11 @@ export function filterAndSortProducts<T extends FilterableProduct>(
   const q = (filters.query ?? '').trim().toLowerCase();
   const filtered = products.filter((p) => {
     if (filters.category && filters.category !== 'all') {
-      if (!p.categories.includes(filters.category) && !p.occasions.includes(filters.category)) {
+      if (filters.category === 'same-day-cake') {
+        if (!p.availableToday) return false;
+      } else if (filters.category === 'next-day-cake') {
+        if (p.availableToday) return false;
+      } else if (!p.categories.includes(filters.category) && !p.occasions.includes(filters.category)) {
         return false;
       }
     }

@@ -44,12 +44,12 @@ const HERO_SLIDES = [
     secondaryTo: '/collections/all',
   },
   {
-    eyebrow: 'Signature Wedding & Milestone Cakes',
-    headline: 'Tiered wedding & milestone cakes made fresh.',
-    subcopy: 'Handcrafted ivory buttercream and fondant centrepieces crafted for unforgettable receptions.',
+    eyebrow: 'Signature Birthday & Milestone Cakes',
+    headline: 'Tiered Birthday & Milestone Cakes made fresh.',
+    subcopy: 'Handcrafted centrepieces crafted for unforgettable moments.',
     image: IMAGES.anniversaryDouble,
     alt: 'Two-tier ivory buttercream anniversary and wedding cake with garden roses and gold leaf',
-    primaryLabel: 'Shop Wedding Cakes',
+    primaryLabel: 'Shop Cakes',
     primaryTo: '/collections/wedding',
     secondaryLabel: 'Explore Occasions',
     secondaryTo: '/collections/occasions',
@@ -94,7 +94,7 @@ const PROMO_BANNERS = [
   },
   {
     title: 'Milestone favourites',
-    caption: 'Chocolate Magic, OneBakeVilla Mix, and Cake in a Can',
+    caption: 'Chocolate Magic, OneBakeVilla Mix, and Daily Cakes Treats',
     image: IMAGES.dessertChocolateVelvet,
     to: '/collections/dessert-cakes',
   },
@@ -130,7 +130,7 @@ const HOW_IT_WORKS = [
 export function HomePage() {
   usePageMeta(
     'OneBakeVilla – Celebration Cakes & Same-Day Delivery',
-    'Fresh celebration cakes, birthday and milestone cakes, cake in a can, and custom cake designs baked daily with same-day chilled delivery.'
+    'Fresh celebration cakes, birthday and milestone cakes, daily cakes treats, and custom cake designs baked daily with same-day chilled delivery.'
   );
 
   const { reviews } = useStore();

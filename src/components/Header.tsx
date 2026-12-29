@@ -106,11 +106,11 @@ export function Header() {
             </div>
 
             <Link
-              to="/collections/cake-in-a-can"
+              to="/collections/daily-cakes-treats"
               onClick={closeAll}
               className="py-2 whitespace-nowrap shrink-0 hover:text-[#47180e] dark:hover:text-[#E8A889] transition-colors"
             >
-              Cake in a Can
+              Daily Cakes Treats
             </Link>
 
             <Link
@@ -293,8 +293,8 @@ export function Header() {
                           </Link>
                         </li>
                         <li>
-                          <Link to="/collections/cake-in-a-can" onClick={closeAll} className="hover:text-[#47180e] dark:hover:text-[#E8A889]">
-                            Cake in a Can
+                          <Link to="/collections/daily-cakes-treats" onClick={closeAll} className="hover:text-[#47180e] dark:hover:text-[#E8A889]">
+                            Daily Cakes Treats
                           </Link>
                         </li>
                       </ul>

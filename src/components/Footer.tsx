@@ -80,7 +80,7 @@ export function Footer() {
               <li><Link to="/collections/all" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">All Cakes</Link></li>
               <li><Link to="/collections/buttercream-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Birthday Cakes</Link></li>
               <li><Link to="/collections/dessert-cakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Milestone Cakes</Link></li>
-              <li><Link to="/collections/cake-in-a-can" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Cake in a Can</Link></li>
+              <li><Link to="/collections/daily-cakes-treats" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Daily Cakes Treats</Link></li>
               <li><Link to="/collections/cupcakes" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Cupcakes</Link></li>
               <li><Link to="/collections/occasions" className="hover:text-[#47180e] dark:hover:text-[#E8A889]">Occasion Cakes</Link></li>
             </ul>
