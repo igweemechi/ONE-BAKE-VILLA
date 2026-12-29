@@ -243,7 +243,7 @@ export function Header() {
                           Browse All Celebration Cakes
                         </h3>
                         <p className="text-xs text-[#6B625B] dark:text-[#BFAEA6] leading-relaxed">
-                          Order ready-today birthday cakes, milestone cakes, and cupcakes before 3:00 PM for chilled delivery.
+                          Order ready-today birthday cakes, milestone cakes, and cupcakes before 9:00 AM for chilled delivery.
                         </p>
                       </div>
                       <Link

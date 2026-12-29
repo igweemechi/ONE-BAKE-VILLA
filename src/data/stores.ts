@@ -106,14 +106,14 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'Custom Orders',
     question: 'Do you offer same-day cake orders?',
     answer:
-      'Yes! We offer same-day cake orders for customers who need a cake at short notice. Simply browse our available same-day cakes on the website, select your preferred cake and place your order before 12 noon. Your cake will be prepared and ready for collection within approximately 3–4 hours.',
+      'Yes! We offer same-day cake orders for customers who need a cake at short notice. Simply browse our available same-day cakes on the website, select your preferred cake and place your order before 9am. Your cake will be prepared and ready for collection within approximately 3–4 hours.',
   },
   {
     id: 'faq-2',
     category: 'Custom Orders',
     question: 'What is the cut-off time for same-day cake orders?',
     answer:
-      'All same-day orders must be placed before 12 noon. Orders placed after 12 noon will automatically be scheduled for the following day.',
+      'All same-day orders must be placed before 9am. Orders placed after 9am will automatically be scheduled for the following day.',
   },
   {
     id: 'faq-3',
@@ -183,7 +183,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: 'Promotions',
     question: 'What are your operating hours?',
     answer:
-      'Our operating and collection hours are between 9:30 am and 3:00 pm. Same-day orders must be placed before 12 noon, while orders placed after the cut-off time will be scheduled for the following day. Thank you for choosing ONE BAKE VILLA. We look forward to making your celebrations a little sweeter!',
+      'Our operating and collection hours are between 9:30 am and 3:00 pm. Same-day orders must be placed before 9am, while orders placed after the cut-off time will be scheduled for the following day. Thank you for choosing ONE BAKE VILLA. We look forward to making your celebrations a little sweeter!',
   },
 
 ];
@@ -264,7 +264,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     image: IMAGES.treatsLoafCupcakes,
     body: [
       'Forgotten anniversaries and surprise office promotions happen to the best of us. Because our bakeries stock freshly baked sponges every morning, same-day delivery never feels rushed.',
-      'Place your order before 3:00 PM for ready-today birthday cakes, milestone cakes, cupcakes, or banana loaves, include the recipient phone number and custom inscription, and add our acrylic topper kit for instant celebration impact.',
+      'Place your order before 9am for ready-today birthday cakes, milestone cakes, cupcakes, or banana loaves, include the recipient phone number and custom inscription, and add our acrylic topper kit for instant celebration impact.',
     ],
   },
 ];

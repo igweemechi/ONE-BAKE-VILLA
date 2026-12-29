@@ -22,9 +22,9 @@ import { CakeImage } from '../components/CakeImage';
 
 const HERO_SLIDES = [
   {
-    eyebrow: 'Artisan Celebration Cakes',
-    headline: 'OneBakeVilla. Handcrafted cakes delivered fresh.',
-    subcopy: 'Fresh celebration cakes, baked daily and delivered same-day.',
+    eyebrow: 'ARTISAN CELEBRATION CAKES',
+    headline: 'OneBakeVilla. Handcrafted cakes freshly baked for you.',
+    subcopy: 'Celebration cakes, baked daily and delivered same-day.',
     image: IMAGES.heroCelebration,
     alt: 'OneBakeVilla white pleated buttercream celebration cake crowned with fresh crimson roses',
     primaryLabel: 'Shop Now',
@@ -34,11 +34,11 @@ const HERO_SLIDES = [
   },
   {
     eyebrow: 'Rich Dessert Indulgence',
-    headline: 'Signature Creamy Red velvet magic in cake - pans',
-    subcopy: 'Cake pans desserts available in 10 cake flavours for only $8.',
+    headline: 'Signature Creamy Red velvet magic in Daily treats sizes for you.',
+    subcopy: 'Cake pans & cans desserts available in from $8.',
     image: IMAGES.dessertChocolateVelvet,
     alt: 'OneBakeVilla Mix red velvet and dark chocolate ganache cake on travertine stand',
-    primaryLabel: 'Shop Milestone Cakes',
+    primaryLabel: 'Shop Daily Cake Treats',
     primaryTo: '/collections/dessert-cakes',
     secondaryLabel: 'Explore Cakes',
     secondaryTo: '/collections/all',

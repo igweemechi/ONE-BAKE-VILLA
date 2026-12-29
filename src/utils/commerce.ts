@@ -38,11 +38,11 @@ export interface DeliveryZone {
 }
 
 export const DELIVERY_ZONES: DeliveryZone[] = [
-  { id: 'ikeja-mainland', name: 'Everleigh Estate & Greenbank', region: 'Greenbank, QLD', fee: 8, eta: '2–3 hours', sameDayCutoff: '3:00 PM' },
-  { id: 'surulere-yaba', name: 'Park Ridge, Munruben & Boronia Heights', region: 'Logan West, QLD', fee: 10, eta: '2–4 hours', sameDayCutoff: '3:00 PM' },
-  { id: 'berger-agege', name: 'Springfield Lakes & Spring Mountain', region: 'Greater Springfield, QLD', fee: 11, eta: '3–4 hours', sameDayCutoff: '2:30 PM' },
-  { id: 'vi-ikoyi-lekki1', name: 'Logan Reserve, Crestmead & Browns Plains', region: 'Logan City, QLD', fee: 12, eta: '3–4 hours', sameDayCutoff: '2:30 PM' },
-  { id: 'ajah-chevron', name: 'Brisbane South & Sunnybank', region: 'Brisbane South, QLD', fee: 15, eta: '3–5 hours', sameDayCutoff: '2:00 PM' },
+  { id: 'ikeja-mainland', name: 'Everleigh Estate & Greenbank', region: 'Greenbank, QLD', fee: 8, eta: '2–3 hours', sameDayCutoff: '9:00 AM' },
+  { id: 'surulere-yaba', name: 'Park Ridge, Munruben & Boronia Heights', region: 'Logan West, QLD', fee: 10, eta: '2–4 hours', sameDayCutoff: '9:00 AM' },
+  { id: 'berger-agege', name: 'Springfield Lakes & Spring Mountain', region: 'Greater Springfield, QLD', fee: 11, eta: '3–4 hours', sameDayCutoff: '9:00 AM' },
+  { id: 'vi-ikoyi-lekki1', name: 'Logan Reserve, Crestmead & Browns Plains', region: 'Logan City, QLD', fee: 12, eta: '3–4 hours', sameDayCutoff: '9:00 AM' },
+  { id: 'ajah-chevron', name: 'Brisbane South & Sunnybank', region: 'Brisbane South, QLD', fee: 15, eta: '3–5 hours', sameDayCutoff: '9:00 AM' },
 ];
 
 export const DISCOUNT_CODES: Record<string, { percent: number; label: string; minSubtotal?: number }> = {

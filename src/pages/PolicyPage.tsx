@@ -51,7 +51,7 @@ export function PolicyPage({ type }: { type: 'privacy' | 'terms' }) {
             1. Same-Day &amp; Custom Lead Times
           </h2>
           <p>
-            Ready-today catalog cakes qualify for same-day delivery when confirmed before the zone cut-off time (3:00 PM for standard local zones). Bespoke fondant and tiered wedding orders require 24–72 hours notice.
+            Ready-today catalog cakes qualify for same-day delivery when confirmed before the zone cut-off time (9:00 AM for standard local zones). Bespoke fondant and tiered wedding orders require 24–72 hours notice.
           </p>
           <h2 className="font-display text-lg font-bold text-[#1A1715] dark:text-[#F5EFEA] pt-2">
             2. Allergens &amp; Ingredients
